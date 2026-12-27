@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account | AK.$ FREELANCERS</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body data-page="login"><nav><a class="brand" href="index.html">AK.$ FREELANCERS</a><span><a href="care.html">Customer care</a><a href="login.html">Login / Sign up</a></span></nav>
+<main><p id="msg" role="status"></p>
+<section id="auth" hidden><h1>Log in or sign up</h1>
+<label>I am a <select id="role"><option value="customer">Customer</option><option value="partner">Partner</option></select></label>
+<label>Name (for sign up)<input id="name" autocomplete="name" maxlength="80"></label>
+<label>Email<input id="email" type="email" autocomplete="email"></label>
+<label>Password (6+ characters)<input id="pass" type="password"></label>
+<button id="login">Log in</button> <button id="signup" class="alt">Create account</button> <button id="reset" class="link">Forgot password?</button></section>
+<section id="dash" hidden><h1 id="hello"></h1><p id="status"></p><button id="logout" class="alt">Log out</button></section>
+<section id="admin" hidden><h2>Partner requests</h2><div id="partners"></div></section></main><script type="module" src="app.js"></script></body></html>
